@@ -1,0 +1,67 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #242424;
+  color: rgba(255, 255, 255, 0.87);
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.row.characters {
+  display: flex;
+  justify-content: center;
+  gap: 50px;   /* espace entre personnages */
+  flex-wrap: wrap; /* responsive */
+}
+
+/* Colonnes personnages */
+.character-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 250px;
+}
+
+.character-col img {
+  max-width: 100%;
+  height: auto;
+}
+
+.character-col button {
+  display: block;
+}
+
+.character-col table {
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Mode clair */
+@media (prefers-color-scheme: light) {
+  body {
+    background-color: #ffffff;
+    color: #213547;
+  }
+}
